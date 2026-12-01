@@ -1,0 +1,7 @@
+encoder,method,validation_linear_probe,validation_mrr,validation_abs_mrr_gap,chosen_leakage,chosen_retrieval,selection_split
+e5,shared_topk,0.9539,0.9685990929603576,0.0010826289653778076,False,False,validation_only
+e5,shared_topk_param_matched,0.9507,0.9670767605304718,0.00043970346450805664,True,True,validation_only
+e5,shared_infonce_matched,0.9961500000000001,0.9629074394702911,0.0046090245246886985,False,False,validation_only
+labse,shared_topk,0.7077,0.9728186368942261,0.003318643569946267,False,False,validation_only
+labse,shared_topk_param_matched,0.7073,0.9726652026176452,0.0031652092933653897,True,False,validation_only
+labse,shared_infonce_matched,0.8871499999999999,0.9711384773254395,0.0016384840011596236,False,True,validation_only

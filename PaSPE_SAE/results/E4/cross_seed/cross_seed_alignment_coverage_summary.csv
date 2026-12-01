@@ -1,0 +1,7 @@
+encoder,branch,all_features,stable_4_of_5,stability_fraction
+e5,private_en,128,10,0.078125
+e5,private_fa,128,7,0.0546875
+e5,shared,512,284,0.5546875
+labse,private_en,128,6,0.046875
+labse,private_fa,128,4,0.03125
+labse,shared,512,159,0.310546875

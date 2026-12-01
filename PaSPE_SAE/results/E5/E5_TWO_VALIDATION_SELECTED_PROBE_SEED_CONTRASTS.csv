@@ -1,0 +1,9 @@
+encoder,primary_comparison,baseline,metric,n_paired_training_seeds,mean_pasp_minus_baseline,seed_bootstrap_ci_low,seed_bootstrap_ci_high,two_sided_exact_seed_sign_flip_p,interpretation
+e5,leakage,shared_topk_param_matched,linear_probe_acc,5,-0.36605,-0.37234999999999996,-0.3597500000000001,0.0625,lower probe accuracy = weaker identifiability under this probe only
+e5,leakage,shared_topk_param_matched,mlp_probe_acc,5,-0.3378,-0.3447,-0.3304,0.0625,lower probe accuracy = weaker identifiability under this probe only
+e5,retrieval,shared_topk_param_matched,linear_probe_acc,5,-0.36605,-0.37234999999999996,-0.3597500000000001,0.0625,lower probe accuracy = weaker identifiability under this probe only
+e5,retrieval,shared_topk_param_matched,mlp_probe_acc,5,-0.3378,-0.3447,-0.3304,0.0625,lower probe accuracy = weaker identifiability under this probe only
+labse,leakage,shared_topk_param_matched,linear_probe_acc,5,-0.16560000000000002,-0.17759999999999998,-0.15245000000000003,0.0625,lower probe accuracy = weaker identifiability under this probe only
+labse,leakage,shared_topk_param_matched,mlp_probe_acc,5,-0.15465,-0.16465,-0.14485,0.0625,lower probe accuracy = weaker identifiability under this probe only
+labse,retrieval,shared_infonce_matched,linear_probe_acc,5,-0.3463,-0.35085,-0.3403999999999999,0.0625,lower probe accuracy = weaker identifiability under this probe only
+labse,retrieval,shared_infonce_matched,mlp_probe_acc,5,-0.33105,-0.34130000000000005,-0.3218,0.0625,lower probe accuracy = weaker identifiability under this probe only

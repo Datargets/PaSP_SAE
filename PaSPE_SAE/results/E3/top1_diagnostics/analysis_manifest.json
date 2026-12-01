@@ -1,0 +1,10 @@
+{
+  "analysis": "Predicted Top-1 Explainability",
+  "run_id": "20261109T092545Z_853b5dd9",
+  "n_seed_rows": 160,
+  "n_detail_files": 160,
+  "n_paired_contrasts": 84,
+  "top1_queries_per_direction": 256,
+  "gold_used_for_feature_selection": false,
+  "note": "Measures functional influence in sparse retrieval, not human semantic interpretability."
+}

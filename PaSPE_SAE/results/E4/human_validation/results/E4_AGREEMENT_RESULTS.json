@@ -1,0 +1,27 @@
+{
+  "run_id": "20261109T092545Z_853b5dd9",
+  "status": "AGREEMENT_RECOMPUTED",
+  "features_n": 16,
+  "n_items": 192,
+  "proportion_both_protocols_interpretable": 0.75,
+  "protocol_kappa_feature_binary": 0.6,
+  "protocol_kappa_item_3class": 0.6563150445425026,
+  "protocol_kappa_concept_category": 0.7948717948717948,
+  "protocol_kappa_cross_language_binary": 0.3103448275862069,
+  "proportion_both_agree_cross_language_description": 0.5625,
+  "item_exact_agreement": 0.7760416666666666,
+  "item_counts_A": {
+    "unclear": 35,
+    "1": 69,
+    "0": 88
+  },
+  "item_counts_B": {
+    "unclear": 60,
+    "1": 46,
+    "0": 86
+  },
+  "joint_fit_count": 46,
+  "joint_negative_count": 73,
+  "frozen_key_verified": false,
+  "group_metrics_recomputed": false
+}

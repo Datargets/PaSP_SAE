@@ -1,0 +1,14 @@
+{
+  "selection_split": "validation_only",
+  "comparisons_per_encoder": {
+    "e5": {
+      "leakage": "shared_topk_param_matched",
+      "retrieval": "shared_topk_param_matched"
+    },
+    "labse": {
+      "leakage": "shared_topk_param_matched",
+      "retrieval": "shared_infonce_matched"
+    }
+  },
+  "statement": "Comparisons defined algorithmically from validation; not externally preregistered"
+}

@@ -1,0 +1,23 @@
+{
+  "run_id": "20261109T092545Z_853b5dd9",
+  "inputs": [
+    {
+      "filename": "E4_Protocol_A_Notes_Cleaned(1).xlsx",
+      "sha256": "b80d18f642ef999ae44dc6dee86a8075184a96d62e10409d088405469a444520",
+      "matches_prior_scoring_input": true,
+      "source_header": "PaSP-SAE \u00b7 E4 \u00b7 AI-generated simulation \u00b7 Protocol A",
+      "source_same_model_statement": true
+    },
+    {
+      "filename": "E4_Protocol_B_Notes_Cleaned(1).xlsx",
+      "sha256": "446af276e2b652c4b6719746d732810fb601cc0740fc99d44008453aefc04af7",
+      "matches_prior_scoring_input": true,
+      "source_header": "PaSP-SAE \u00b7 E4 \u00b7 AI-generated simulation \u00b7 Protocol B",
+      "source_same_model_statement": true
+    }
+  ],
+  "investigator_statement": "Investigator reports human semantic judgments.",
+  "origin_status": "Scoring does not authenticate origin. See E4_HUMAN_STATUS.json for the investigator report and historical discrepancy.",
+  "cross_workbook_source_text_and_ids_match": true,
+  "frozen_kit_verified": false
+}

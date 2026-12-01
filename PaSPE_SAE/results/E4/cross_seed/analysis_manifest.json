@@ -1,0 +1,47 @@
+{
+  "experiment_id": "20261109T092545Z_853b5dd9",
+  "source_run_directory": "/content/drive/MyDrive/PaSP_SAE_Colab/fresh_experiments/20261109T092545Z_853b5dd9",
+  "analysis": "post-training multilingual sparse-feature profiling and cross-seed alignment",
+  "encoders": [
+    "e5",
+    "labse"
+  ],
+  "available_seeds": {
+    "e5": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "labse": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ]
+  },
+  "reference_seed": 11,
+  "architecture": "PaSP-SAE V3: shared 512 Top32; private common backbone 128 Top16 with language adapters",
+  "checkpoint_retraining": false,
+  "validation_feature_selection_only": true,
+  "alignment_fit_split": "validation",
+  "alignment_confirmation_split": "test",
+  "matching_method": "Hungarian max Pearson activation agreement, per encoder and branch",
+  "validation_corr_threshold": 0.4,
+  "test_corr_threshold": 0.3,
+  "min_activation_support": 20,
+  "min_stable_seeds_including_reference": 4,
+  "selected_candidate_features": 40,
+  "confirmed_match_count": 2061,
+  "heldout_functional_feature_records": 56,
+  "human_labels_verified": false,
+  "known_limitations": [
+    "Private routes use language-conditioned adapters and decoders, not language-exclusive human features.",
+    "Hungarian one-to-one feature matching does not capture many-to-one or one-to-many concept splitting.",
+    "Matched activation patterns do not establish semantic identity or causal explanation.",
+    "Top sentences and lexical cues may reflect corpus, frequency, or phrasing confounds.",
+    "External human annotation and controlled counterexamples are required for semantic claims."
+  ]
+}

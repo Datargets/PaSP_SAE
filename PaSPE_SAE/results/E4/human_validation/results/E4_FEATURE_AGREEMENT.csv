@@ -1,0 +1,17 @@
+feature_key,interpretable_0_1_r1,en_fa_description_agrees_0_1_r1,concept_category_r1,interpretable_0_1_r2,en_fa_description_agrees_0_1_r2,concept_category_r2,both_interpretable,both_bilingual_agreement
+e5_shared_152,1,1,science_method,1,1,science_method,True,True
+e5_shared_272,1,1,science_method,0,0,unclear,False,False
+e5_shared_284,1,1,science_method,1,1,science_method,True,True
+e5_shared_297,1,1,biomedical,0,0,unclear,False,False
+e5_shared_312,1,1,science_method,1,1,science_method,True,True
+e5_shared_415,1,1,biomedical,1,0,biomedical,True,False
+e5_shared_460,1,1,biomedical,1,1,biomedical,True,True
+e5_shared_83,1,1,biomedical,1,0,biomedical,True,False
+labse_shared_136,1,1,biomedical,1,0,biomedical,True,False
+labse_shared_227,0,0,unclear,0,0,unclear,False,False
+labse_shared_268,0,0,unclear,0,0,unclear,False,False
+labse_shared_273,1,1,biomedical,1,1,biomedical,True,True
+labse_shared_275,1,1,biomedical,1,1,biomedical,True,True
+labse_shared_353,1,1,biomedical,1,1,biomedical,True,True
+labse_shared_354,1,1,science_method,1,1,science_method,True,True
+labse_shared_473,1,1,biomedical,1,1,biomedical,True,True

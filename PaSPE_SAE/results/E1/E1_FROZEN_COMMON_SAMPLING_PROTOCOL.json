@@ -1,0 +1,8 @@
+{
+  "train_pair_id_sha256": "f593a96cfc7feddfbf902a1f4e5b503ef7fb0b07b739ae63ec2f42b183feaeef",
+  "train_n_pairs": 5000,
+  "seed": 2027,
+  "sampling": "sorted random subset of train pairs, same for every method",
+  "validation_n_pairs": 2000,
+  "test_n_pairs": 2000
+}
